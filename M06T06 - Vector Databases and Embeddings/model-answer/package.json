@@ -1,0 +1,17 @@
+{
+  "name": "vector_db_task",
+  "version": "1.0.0",
+  "description": "Localized vector similarity search engine utilizing four dimensional semantic profiles",
+  "main": "semantic_search.js",
+  "scripts": {
+    "start": "node semantic_search.js"
+  },
+  "keywords": [
+    "vector",
+    "embeddings",
+    "cosine-similarity",
+    "semantic-search"
+  ],
+  "author": "HyperionDev",
+  "license": "ISC"
+}
